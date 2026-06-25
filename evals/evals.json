@@ -1,0 +1,23 @@
+{
+  "skill_name": "selling-to-your-network",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "I left my old company to start a consultancy and I'm meeting a former colleague for coffee on Friday who's now a VP somewhere and could genuinely use what I do. But we're friendly — it'd be weird to suddenly grill him about his problems. How do I actually turn this into a real conversation without making it awkward?",
+      "expected_output": "Produces a pre-meeting message, a meeting flow that puts the user's update first then transitions to softened discovery, a follow-up working-call option, and a mindset note. Stays warm and non-scripted.",
+      "files": []
+    },
+    {
+      "id": 1,
+      "prompt": "I keep getting coffees and catch-ups with people from my network who are curious what I'm building, and they're always lovely, but they go nowhere — we just chat and I never get to anything real about whether they'd buy. What am I doing wrong?",
+      "expected_output": "Diagnoses the 'orbit your update / flip it back too early' trap, coaches the give-your-update-first sequencing, and gives a concrete flow plus the split-into-a-working-call option. Should feel like coaching, not a script.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Reconnecting with an old client I haven't spoken to in two years — we got on really well. I've got a new product now that's perfect for them. Meeting them for lunch next week. How do I bring it up without it feeling like I only reached out to sell them something?",
+      "expected_output": "Handles the 'only here to sell' fear with expectation-setting and sequencing, produces a tailored message and lunch flow, and keeps it relationship-first. Offers the decide-whether-to-continue close.",
+      "files": []
+    }
+  ]
+}
